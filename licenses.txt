@@ -1,0 +1,13 @@
+Gasing: spinning tops at the void deck. One HTML file; everything it needs is inside it.
+
+The game's own code: MIT License, (c) 2026 YuLiangGoh.
+
+Inside index.html:
+- three.js, MIT License, (c) 2010-2026 three.js authors. https://threejs.org
+- postprocessing, Zlib License, (c) 2015 Raoul van Rüschen. https://github.com/pmndrs/postprocessing
+- N8AO, CC0 1.0. https://github.com/N8python/n8ao
+- meshoptimizer decoder (via three.js), MIT License, (c) 2016-2026 Arseny Kapoulkine.
+- Fonts under the SIL Open Font License 1.1: Bungee (David Jonathan Ross), IBM Plex Sans Condensed (IBM Corp.), Gochi Hand (Huerta Tipográfica).
+- From Poly Haven (polyhaven.com), CC0 1.0: the park_parking sky; the concrete_floor_worn_001, painted_plaster_wall and terrazzo_tiles textures; the mounted_fluorescent_lights, plastic_monobloc_chair_01, plastic_broom, portable_cassette_player and sungka_board models.
+
+The tops, their paint, the chalk, the slippers and every sound are made by the code.
